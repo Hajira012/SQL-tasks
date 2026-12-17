@@ -1,0 +1,17 @@
+use world2;
+select * from sales;
+desc sales;
+alter table sales modify column orderdate date;
+select product from sales;
+select min(Quantity) from sales;
+select max(Quantity) from sales;
+select avg(TotalAmount) from sales;
+select sum(TotalAmount) as grandTotal from sales;
+select * from sales order by TotalAmount asc;
+select * from sales order by TotalAmount; 
+Select customer, Quantity from sales order by Quantity desc;
+select product,avg(Totalamount)as avg_amount from sales group by product order by avg_amount asc;
+select product,sum(quantity) from sales group by product;
+select customer,sum(totalamount) from sales group by customer;
+select product,max(quantity) as maximum_qt from sales group by product;
+select max(quantity) as maximum_quantity from sales;
