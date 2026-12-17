@@ -1,0 +1,10 @@
+use hajira;
+create table Route_Academy2(Employee_ID INT primary key,Employee_Name varchar(50) not null,Age int,Gender varchar(10),Department varchar(30),salary decimal(10,2),joining_Date date, Email varchar(100) unique);
+desc Route_Academy2;
+select * from Route_Academy2;
+insert into Route_Academy2 values(101,"Ardra",25,"female","sales",35000.00,"2024-02-25","shemil@gmail.com");
+create table Route_Academy3(Employee_ID INT primary key,Employee_Name varchar(50) not null,Age int,Gender varchar(10),Department varchar(30) default " Data analytics",salary decimal(10,2),joining_Date date, Email varchar(100) unique);
+desc  Route_Academy3;
+insert into  Route_Academy3(employee_id,employee_name,age,gender,salary,joining_date,email)value(101,"hajira",22,"female",35000,"2024-02-25","hajira@gmail.com");
+select * from Route_Academy3;
+drop database hajira;
